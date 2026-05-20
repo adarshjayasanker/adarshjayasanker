@@ -1,16 +1,115 @@
-## Hi there 👋
+# Adarsh Jayasanker
 
-<!--
-**adarshjayasanker/adarshjayasanker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering-focused Full Stack Developer exploring backend architecture, scalable systems, and production-grade applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+* JavaScript & TypeScript
+* Backend Engineering
+* MERN Stack Development
+* System Design Fundamentals
+* Production-Oriented Web Applications
+* Scalable API Architecture
+
+---
+
+## Engineering Philosophy
+
+I believe strong software engineering is built through deep understanding, disciplined execution, and long-term thinking.
+
+My current focus is strengthening:
+
+* Computer Science fundamentals
+* JavaScript internals
+* Backend architecture
+* Problem-solving ability
+* Production-grade engineering practices
+
+I prefer understanding systems from first principles instead of relying on shallow implementation patterns.
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* React
+* Tailwind CSS
+* JavaScript
+* HTML5
+* CSS3
+
+### Backend
+
+* Node.js
+* Express.js
+* REST APIs
+* JWT Authentication
+
+### Database
+
+* MongoDB
+* PostgreSQL (Learning)
+
+### Tools & Workflow
+
+* Git & GitHub
+* VS Code
+* Postman
+* Linux Fundamentals
+* Docker (Learning)
+
+---
+
+## Current Goals
+
+* Build production-grade full stack applications
+* Strengthen backend and systems engineering skills
+* Improve debugging and architectural thinking
+* Become highly proficient in JavaScript and TypeScript
+* Transition toward scalable systems and engineering leadership
+
+---
+
+## Featured Project
+
+### Greenx Platform
+
+Lead generation and service management platform developed for a real pest control business.
+
+#### Features
+
+* JWT Authentication
+* Admin Dashboard
+* Service Management
+* Gallery Image Uploads
+* Testimonial Approval Workflow
+* Lead Collection Pipeline
+* Responsive UI
+
+#### Stack
+
+React • Node.js • Express.js • MongoDB • Tailwind CSS
+
+---
+
+## Learning Journey
+
+Currently focused on:
+
+* CS Fundamentals
+* Async JavaScript Internals
+* API Design
+* Database Design
+* Scalable Backend Patterns
+* System Design Foundations
+
+---
+
+## Philosophy Toward Growth
+
+I approach software engineering as a long-term craft.
+
+My goal is not only to build applications, but to develop the engineering depth, systems thinking, and technical leadership required to eventually architect impactful products and scalable technology systems.
