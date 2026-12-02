@@ -23,22 +23,26 @@ Key engineering areas:
   
 Live Website: https://www.greenxpcs.com
 
-
 ---
+## Independent Engineering Project
+### NEXORA
+#### Enterprise Operations & Procurement Management Platform
+An independent flagship project currently in it's Product Discovery and engineering foundation phase.
 
-## Engineering Philosophy
+The project explores:
+* Enterprise application architecture
+* Organization management
+* Multi-tenancy
+* Role-based access control
+* Vendor management
+* Inventory and procurement
+* Approval workflows
+* Relational database engineering
 
-I believe strong software engineering is built through deep understanding, disciplined execution, and long-term thinking.
+Proposed technology direction:
+TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma and Docker.
 
-My current focus is strengthening:
-
-* Computer Science fundamentals
-* JavaScript internals
-* Backend architecture
-* Problem-solving ability
-* Production-grade engineering practices
-
-I prefer understanding systems from first principles instead of relying on shallow implementation patterns.
+Project functionality and technologies will be documented as implementation progresses.
 
 ---
 
