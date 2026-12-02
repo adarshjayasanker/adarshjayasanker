@@ -45,86 +45,57 @@ TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma and Docker.
 Project functionality and technologies will be documented as implementation progresses.
 
 ---
-
-## Tech Stack
-
+## Technical Skills
 ### Frontend
-
-* React
-* Tailwind CSS
 * JavaScript
+* React
 * HTML5
 * CSS3
-
+* React Router
 ### Backend
-
 * Node.js
 * Express.js
 * REST APIs
 * JWT Authentication
-
+* Session-Based Authentication
 ### Database
-
 * MongoDB
-* PostgreSQL (Learning)
-
-### Tools & Workflow
-
-* Git & GitHub
-* VS Code
+* Mongoose
+* Database Schema Design
+* CRUD Operations
+### Tools & Deployment
+* Git
+* GitHub
 * Postman
+* Vite
+* Vercel
+* Render
+* MongoDB Atlas
+
+---
+## Currently Developing
+* TypeScript
+* SQL and PostgreSQL
+* Data Structures and Algorithms
+* Backend Engineering
+* Database Engineering
+* Software Testing
 * Linux Fundamentals
-* Docker (Learning)
+* Docker
+* System Design Fundamentals
 
 ---
+## Engineering Philosophy
+I believe strong software engineering requires more than writing functional code.
 
-## Current Goals
+It requires understanding the underlying systems, making deliberate technical decisions, building maintainable software and taking responsibility for the behavior of applications in production.
 
-* Build production-grade full stack applications
-* Strengthen backend and systems engineering skills
-* Improve debugging and architectural thinking
-* Become highly proficient in JavaScript and TypeScript
-* Transition toward scalable systems and engineering leadership
+My approach is:
 
----
-
-## Featured Project
-
-### Greenx Platform
-
-Lead generation and service management platform developed for a real pest control business.
-
-#### Features
-
-* JWT Authentication
-* Admin Dashboard
-* Service Management
-* Gallery Image Uploads
-* Testimonial Approval Workflow
-* Lead Collection Pipeline
-* Responsive UI
-
-#### Stack
-
-React • Node.js • Express.js • MongoDB • Tailwind CSS
+#### Understand -> Design -> Implement -> Test -> Verify -> Improve
 
 ---
-
-## Learning Journey
-
-Currently focused on:
-
-* CS Fundamentals
-* Async JavaScript Internals
-* API Design
-* Database Design
-* Scalable Backend Patterns
-* System Design Foundations
-
----
-
-## Philosophy Toward Growth
-
-I approach software engineering as a long-term craft.
-
-My goal is not only to build applications, but to develop the engineering depth, systems thinking, and technical leadership required to eventually architect impactful products and scalable technology systems.
+## Connect
+Email: dev.adarshjayasanker@gmail.com
+LinkedIn: https://www.linkedin.com/in/adarsh-jayasanker-76b376398
+GitHub: https://github.com/adarshjayasanker
