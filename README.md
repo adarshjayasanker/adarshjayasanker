@@ -7,7 +7,8 @@ I have practical experience independently developing and maintaining a productio
 My current engineering focus is on strengthening backend development, TypeScript, relational databases, software architecture and production engineering practices.
 
 ---
-## professional Experience
+## Professional Experience
+### Greenx Platform V2
 
 ---
 
