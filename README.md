@@ -97,5 +97,7 @@ My approach is:
 ---
 ## Connect
 Email: dev.adarshjayasanker@gmail.com
+
 LinkedIn: https://www.linkedin.com/in/adarsh-jayasanker-76b376398
+
 GitHub: https://github.com/adarshjayasanker
