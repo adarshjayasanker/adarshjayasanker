@@ -10,6 +10,8 @@ My current engineering focus is on strengthening backend development, TypeScript
 ## Professional Experience
 ### Greenx Platform V2
 #### Real-Client Production Application
+Developing and maintaining a full-stack business platform for Greenx Pest Control & Bird Netting Services.
+
 
 ---
 
