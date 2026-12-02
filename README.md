@@ -11,6 +11,16 @@ My current engineering focus is on strengthening backend development, TypeScript
 ### Greenx Platform V2
 #### Real-Client Production Application
 Developing and maintaining a full-stack business platform for Greenx Pest Control & Bird Netting Services.
+Key engineering areas:
+* React-based frontend development
+* Node.js and Express backend
+* REST API development
+* MongoDB and Mongoose integration
+* Session-based authentication
+* Administrative workflows
+* Customer enquiry and lead management
+* Production deployment
+Live Website: https://www.greenxpcs.com
 
 
 ---
