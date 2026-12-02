@@ -1,7 +1,9 @@
 # Adarsh Babu Jayasanker
 ## Full-Stack Developer | React | JavaScript | Node.js | Express | MongoDB
+I am a Full-Stack Developer focused on building practical web applications and developing strong software engineering fundamentals.
+I have practical experience independently developing and maintaining a production web platform for a real business, working across frontend development, backend APIs, database integration, authentication and business workflows.
+My current engineering focus is on strengthening backend development, TypeScript, relational databases, software architecture and production engineering practices.
 
-Engineering-focused Full Stack Developer exploring backend architecture, scalable systems, and production-grade applications.
 
 ---
 
