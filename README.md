@@ -5,18 +5,7 @@ I am a Full-Stack Developer focused on building practical web applications and d
 I have practical experience independently developing and maintaining a production web platform for a real business, working across frontend development, backend APIs, database integration, authentication and business workflows.
 
 My current engineering focus is on strengthening backend development, TypeScript, relational databases, software architecture and production engineering practices.
-
-
----
-
-## Current Focus
-
-* JavaScript & TypeScript
-* Backend Engineering
-* MERN Stack Development
-* System Design Fundamentals
-* Production-Oriented Web Applications
-* Scalable API Architecture
+## professional Experience
 
 ---
 
